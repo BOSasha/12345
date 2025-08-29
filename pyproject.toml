@@ -1,0 +1,7 @@
+[project]
+name = "BotFRusH"
+version = "0.1.0"
+description = ""
+authors = ["BOSasha <oleksandrbezuglenko@gmail.com>"]
+requires-python = ">=3.11"
+dependencies = []
